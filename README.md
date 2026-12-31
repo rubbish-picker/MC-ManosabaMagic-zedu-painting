@@ -1,6 +1,6 @@
 # ManosabaMagic · 绘画识别
 
-为 [ManosabaMagic](https://github.com/rubbish-picker/MC-ManosabaMagic-public) 制作的图片分类工具，属于《魔法少女的魔女审判》非官方粉丝作品。项目已停止维护，免费公开源码及 ONNX 模型，不包含训练图片。
+为 [ManosabaMagic](https://github.com/rubbish-picker/MC-ManosabaMagic) 制作的图片分类工具，属于《魔法少女的魔女审判》非官方粉丝作品。项目已停止维护，此处为最后代码快照及 ONNX 模型，不包含训练图片。
 
 ## 使用
 
